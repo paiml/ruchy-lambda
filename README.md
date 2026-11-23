@@ -499,3 +499,7 @@ Built with optimization insights from:
 **Latest**: v3.212.0 (2025-11-20)
 **Deployed**: `ruchy-simd-arm64` (AWS Lambda us-east-1 Graviton2)
 **Cold Start**: 6.70ms (29% faster than x86_64, 12.8x faster than Python)
+
+<!-- FUNNEL-001 footer: replace ruchy-lambda with the repo name -->
+---
+📚 **Learn this hands-on:** [Pragmatic AI Labs courses on Coursera](https://www.coursera.org/partners/pragmatic-ai-labs?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=ruchy-lambda) · ✉ [Free newsletter](https://ds500.paiml.com/mailing?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=ruchy-lambda)
